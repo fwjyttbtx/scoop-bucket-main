@@ -1,16 +1,16 @@
 {
-    "version": "1.0.168",
+    "version": "1.0.169",
     "description": "The world's first and the best Office suite designed for AI agents",
     "homepage": "https://officecli.ai",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.168/officecli-win-x64.exe#/officecli.exe",
-            "hash": "5af6052cc7529155e18b6ac879132e3a946afa85bfb5e7b40db86c62215c6ab0"
+            "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-win-x64.exe#/officecli.exe",
+            "hash": "a6c0bf845b0e3328b3d60290624d30084cd76f1edaad2a19db722acddf820936"
         },
         "arm64": {
-            "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.168/officecli-win-arm64.exe#/officecli.exe",
-            "hash": "cb1caf6f4268c74abc14a9c8bd7580eaac5d42a3b9c7292bff22f46f7e43bfe2"
+            "url": "https://github.com/iOfficeAI/OfficeCLI/releases/download/v1.0.169/officecli-win-arm64.exe#/officecli.exe",
+            "hash": "e69bc33dcffa5f0ac5363f4b95e4751bdc777e8867782939468913ab9db283d0"
         }
     },
     "bin": "officecli.exe",
