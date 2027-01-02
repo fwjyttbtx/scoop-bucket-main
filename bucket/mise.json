@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.23",
+    "version": "2027.1.1",
     "description": "Polyglot tool version manager and task runner",
     "homepage": "https://mise.jdx.dev/",
     "license": "MIT",
@@ -13,12 +13,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-windows-x64.zip",
-            "hash": "8b39a301da966a0b9f1055abceac9791ef99608f83fd547ca9304b2253c9d974"
+            "url": "https://github.com/jdx/mise/releases/download/v2027.1.1/mise-v2027.1.1-windows-x64.zip",
+            "hash": "8d2815975eaea03df9adbe856f69e5c3b7e13164eaf393b823c8dd79aef27e44"
         },
         "arm64": {
-            "url": "https://github.com/jdx/mise/releases/download/v2026.12.23/mise-v2026.12.23-windows-arm64.zip",
-            "hash": "79679f7249407b19cd0dcf01ddd98a28cb7ddad42076a3ea352702ebcd91ceac"
+            "url": "https://github.com/jdx/mise/releases/download/v2027.1.1/mise-v2027.1.1-windows-arm64.zip",
+            "hash": "dec5e586789a6c4d9e80159a2c2c36362d335bdce0d013c700b45fe8c398d1ac"
         }
     },
     "extract_dir": "mise",
