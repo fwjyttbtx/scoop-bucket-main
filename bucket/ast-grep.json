@@ -1,20 +1,20 @@
 {
-    "version": "0.51.4",
+    "version": "0.51.5",
     "description": "A fast and polyglot tool for code searching, linting, rewriting at large scale.",
     "homepage": "https://ast-grep.github.io",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-x86_64-pc-windows-msvc.zip",
-            "hash": "815abb95d923b4468dc5cae419b8e5af337de2622711cff51545539294114295"
+            "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.5/app-x86_64-pc-windows-msvc.zip",
+            "hash": "05b789212b377fe3f22cb4601b0aca2a03b29ab5e7dc94fdb477bcf8165bfe3c"
         },
         "32bit": {
-            "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-i686-pc-windows-msvc.zip",
-            "hash": "a8215778a9333abecedd63e55a2b85170821abb19b131f0b0a0963c00f0818d8"
+            "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.5/app-i686-pc-windows-msvc.zip",
+            "hash": "89e59bfa3a67e3b17e25d3c187fb2fad1965d90d9b8da2251eef3696e74f5e9f"
         },
         "arm64": {
-            "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.4/app-aarch64-pc-windows-msvc.zip",
-            "hash": "6b7802e86c7a954222471320ddcceea1937d8f1932667bec2e0a0dbd815d9de5"
+            "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.5/app-aarch64-pc-windows-msvc.zip",
+            "hash": "5afab827261d40e2d15d858b1f7be90603545fd16ed04c492af0d0dbc81dde8d"
         }
     },
     "bin": [
